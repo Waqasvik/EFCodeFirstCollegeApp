@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "zlj6v3MVu7g=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\PMLS\\Downloads\\EFCodeFirstCollegeAppFinal\\EFCodeFirstCollegeAppFinal\\EFCodeFirstCollegeApp\\EFCodeFirstCollegeApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PMLS\\.nuget\\packages\\entityframework\\6.4.4\\entityframework.6.4.4.nupkg.sha512"
+  ],
+  "logs": []
+}

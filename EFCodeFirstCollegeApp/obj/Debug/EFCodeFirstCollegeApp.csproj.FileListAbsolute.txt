@@ -1,0 +1,10 @@
+C:\Users\PMLS\Downloads\EFCodeFirstCollegeAppFinal\EFCodeFirstCollegeAppFinal\EFCodeFirstCollegeApp\bin\Debug\EFCodeFirstCollegeApp.exe.config
+C:\Users\PMLS\Downloads\EFCodeFirstCollegeAppFinal\EFCodeFirstCollegeAppFinal\EFCodeFirstCollegeApp\bin\Debug\EFCodeFirstCollegeApp.exe
+C:\Users\PMLS\Downloads\EFCodeFirstCollegeAppFinal\EFCodeFirstCollegeAppFinal\EFCodeFirstCollegeApp\bin\Debug\EFCodeFirstCollegeApp.pdb
+C:\Users\PMLS\Downloads\EFCodeFirstCollegeAppFinal\EFCodeFirstCollegeAppFinal\EFCodeFirstCollegeApp\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\PMLS\Downloads\EFCodeFirstCollegeAppFinal\EFCodeFirstCollegeAppFinal\EFCodeFirstCollegeApp\bin\Debug\EntityFramework.dll
+C:\Users\PMLS\Downloads\EFCodeFirstCollegeAppFinal\EFCodeFirstCollegeAppFinal\EFCodeFirstCollegeApp\obj\Debug\EFCodeFirstCollegeApp.csproj.AssemblyReference.cache
+C:\Users\PMLS\Downloads\EFCodeFirstCollegeAppFinal\EFCodeFirstCollegeAppFinal\EFCodeFirstCollegeApp\obj\Debug\EFCodeFirstCollegeApp.csproj.CoreCompileInputs.cache
+C:\Users\PMLS\Downloads\EFCodeFirstCollegeAppFinal\EFCodeFirstCollegeAppFinal\EFCodeFirstCollegeApp\obj\Debug\EFCodeFi.1ABE03AA.Up2Date
+C:\Users\PMLS\Downloads\EFCodeFirstCollegeAppFinal\EFCodeFirstCollegeAppFinal\EFCodeFirstCollegeApp\obj\Debug\EFCodeFirstCollegeApp.exe
+C:\Users\PMLS\Downloads\EFCodeFirstCollegeAppFinal\EFCodeFirstCollegeAppFinal\EFCodeFirstCollegeApp\obj\Debug\EFCodeFirstCollegeApp.pdb
