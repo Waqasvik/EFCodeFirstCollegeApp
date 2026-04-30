@@ -1,21 +1,23 @@
-# EF Code First College App
+# C# Projects
 
-This is a basic Entity Framework Code First console application.
+These are small projects I completed using C# and the .NET Framework during this course.
 
-It creates a Student database using Code First and adds one student record.
+## Projects
 
-## Project Details
+- Entity Framework Code First Student App
 
-- Project name: EFCodeFirstCollegeApp
-- Database name: ThirdStudentCodeFirstDB
-- Student added: Ayesha
-- Technology: C# Console Application, .NET Framework 4.8, Entity Framework 6
+## Entity Framework Code First Student App
 
-## How to Run
+This project is a basic console application created using C# and Entity Framework Code First. The application creates a student database and adds one student record.
 
-1. Open `EFCodeFirstCollegeApp.sln` in Visual Studio.
-2. Restore NuGet packages if Visual Studio asks.
-3. Build the solution.
-4. Run the project using Ctrl + F5.
+## Skills Gained
 
-The console will show that one student has been added successfully.
+Through this course, I practiced and learned:
+
+- C# programming
+- .NET Framework
+- Entity Framework
+- Code First workflow
+- SQL Server database basics
+- Console application development
+- Git and GitHub
